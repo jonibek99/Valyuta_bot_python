@@ -115,3 +115,4 @@ dispatcher.add_handler(CommandHandler("kurs", kurs))
 # Botni ishga tushurish
 updater.start_polling()
 updater.idle()
+'frr'
