@@ -1,0 +1,4 @@
+forex-python
+python-dotenv
+python-telegram-bot==13.15
+tinyDb
